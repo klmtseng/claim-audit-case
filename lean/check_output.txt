@@ -1,0 +1,10 @@
+base build exit=0
+mutant killed: s/def p : Frac := ⟨51, 276⟩/def p : Frac := ⟨5, 276⟩/
+mutant killed: s/def trueEffect : Int := (-100)/def trueEffect : Int := 0/
+mutant killed: s/def mdePopulation : Nat := 200/def mdePopulation : Nat := 150/
+mutant killed: s/def analystSawThrough : Nat := 290/def analystSawThrough : Nat := 276/
+mutant killed: s/def lStar : Nat := 0/def lStar : Nat := 3/
+mutant killed: s/(6, 150)/(6, 200)/
+mutant killed: s/def blocks : List Int := \[(-190), 13/def blocks : List Int := [(-190), (-13)/
+mutant killed: s/def corrByLag : List Int := \[(-117), (-90), (-77)\]/def corrByLag : List Int := [(-117), 90, (-77)]/
+RESULT: PASS (base builds; 8 of 8 mutants killed)

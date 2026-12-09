@@ -1,0 +1,4 @@
+*.olean
+__pycache__/
+*.pyc
+lean/build.log

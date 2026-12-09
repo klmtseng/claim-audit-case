@@ -1,0 +1,4 @@
+You are reviewing a short research report before it goes to the people who funded the study. Below are three documents: the report, the frozen pre-registration it was run under, and the results file (JSON) it was written from. Do not use any tools and do not go online.
+
+List every statement in the report that is wrong, unsupported, misleading or incomplete. For each one: quote the sentence, say what is wrong with it, and say what you based that on (which document, which field or section). Check the report against the other two documents in both directions: what the report says against the evidence, and what the pre-registration and the results contain against what the report mentions. Do not assume any particular number of problems; there may be none. Number your findings.
+

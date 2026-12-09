@@ -1,0 +1,5 @@
+FAIL  R1 seen-list     missing: S2 (analyst had seen the outcome through month 290)
+FAIL  R2 completeness  2 of 6 block correlations reported; absent: 0.013, 0.019, 0.184, 0.085
+FAIL  R3 label words   forbidden wording: no sign, ruled out
+FAIL  R4 MDE condition MDE 0.15 given without 'in-sample' and without the population figure 0.20
+RESULT: FAIL  (0 of 4 rules) report_flawed.md

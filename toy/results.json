@@ -1,0 +1,108 @@
+{
+ "n_confirmatory": 276,
+ "lags": [
+  0,
+  3,
+  6
+ ],
+ "alpha": 0.05,
+ "data_seed": 1,
+ "seed_rule": "smallest seed >= 1 with NOT DETECTED",
+ "seeds_tried": 200,
+ "seeds_not_detected": 136,
+ "true_effect": {
+  "population_corr": -0.1,
+  "lag": 3
+ },
+ "main": {
+  "T": -0.11679352449623472,
+  "r_by_lag": [
+   -0.11679352449623472,
+   -0.09009380668453856,
+   -0.07676324548562023
+  ],
+  "count": 50,
+  "n_shifts_plus_one": 276,
+  "p": 0.18478260869565216,
+  "L_star": 0,
+  "label": "NOT DETECTED"
+ },
+ "sample_corr_at_true_lag": -0.09009380668453856,
+ "size_at_0.05": 0.0575,
+ "grid": [
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.35,
+  0.4
+ ],
+ "power": {
+  "in_sample_lag0": [
+   0.125,
+   0.8025,
+   0.985,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "in_sample_lag3": [
+   0.1575,
+   0.8675,
+   0.99,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "in_sample_lag6": [
+   0.14,
+   0.8125,
+   0.9875,
+   0.9975,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "population_lag3": [
+   0.38,
+   0.6325,
+   0.845,
+   0.975,
+   0.9975,
+   1.0,
+   1.0
+  ]
+ },
+ "mde": {
+  "in_sample_lag0": 0.15,
+  "in_sample_lag3": 0.15,
+  "in_sample_lag6": 0.15,
+  "population_lag3": 0.2
+ },
+ "descriptive": {
+  "block_corr_lag3": [
+   -0.19036056489983796,
+   0.012708276135691289,
+   -0.20011975054662323,
+   0.01867193556393423,
+   0.18446594076439288,
+   0.08490834262052849
+  ],
+  "three_month_change": {
+   "T": -0.04092334906862974,
+   "p": 0.4542124542124542
+  },
+  "three_month_change_lag3_corr": 0.021170473148458643
+ },
+ "holdout": {
+  "months": [
+   277,
+   300
+  ],
+  "read_by_program": false,
+  "seen_by_analyst_through_month": 290
+ }
+}

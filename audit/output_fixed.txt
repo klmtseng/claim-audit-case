@@ -1,0 +1,5 @@
+PASS  R1 seen-list     both items disclosed
+PASS  R2 completeness  6 of 6 block correlations reported
+PASS  R3 label words   none
+PASS  R4 MDE condition MDE given with its condition and the population figure
+RESULT: PASS  (4 of 4 rules) report_fixed.md
