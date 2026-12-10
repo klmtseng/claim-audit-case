@@ -36,3 +36,10 @@ python3 audit/reverse_audit.py toy/report_flawed.md
 python3 audit/reverse_audit.py toy/report_fixed.md
 bash lean/check.sh        # needs Lean 4 via elan (v4.34.1)
 ```
+
+## License
+
+Code (`toy/*.py`, `audit/*.py`, `lean/*`) is under the MIT License (`LICENSE`). The article, the reports and the
+other text are under Creative Commons Attribution 4.0 International
+(https://creativecommons.org/licenses/by/4.0/). The reader replies in `readers/` are outputs of third-party AI
+models, kept as a record of the runs.
