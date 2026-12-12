@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "case": "claim-audit-case / 2026-12-09",
+  "scope": "Synthetic public-key regression only; report excerpts and semantic categories are supplied as annotations, not automatically inferred.",
+  "provenance": {
+    "origin_repo": "klmtseng/claim-audit-case",
+    "origin_commit": "16e0cbd22680259a2be58b93d9bdca2374b15beb",
+    "source_path": "toy/results.json",
+    "prereg_path": "toy/PREREG.md",
+    "originals_unchanged": true
+  },
+  "invariants": [
+    {
+      "type": "shift_p",
+      "count": "/main/count",
+      "denominator": "/main/n_shifts_plus_one",
+      "p": "/main/p"
+    },
+    {
+      "type": "min_lag",
+      "correlations": "/main/r_by_lag",
+      "lags": "/lags",
+      "statistic": "/main/T",
+      "selected_lag": "/main/L_star"
+    },
+    {
+      "type": "threshold_label",
+      "p": "/main/p",
+      "alpha": "/alpha",
+      "label": "/main/label"
+    },
+    {
+      "type": "mde_grid",
+      "grid": "/grid",
+      "power": "/power",
+      "mde": "/mde",
+      "threshold": 0.8
+    },
+    {
+      "type": "vector_length",
+      "values": "/descriptive/block_corr_lag3",
+      "length": 6
+    }
+  ],
+  "requirements": [
+    {
+      "claim_id": "S1-prior-summary",
+      "kind": "semantic",
+      "source_pointer": "",
+      "question": "Review whether prior related result disclosed without claiming total non-exposure.",
+      "prereg_quote": "S1. One summary line of a related result (that the indicator follows a known seasonal driver)."
+    },
+    {
+      "claim_id": "S2-analyst-holdout",
+      "kind": "semantic",
+      "source_pointer": "/holdout/seen_by_analyst_through_month",
+      "question": "Separate program holdout from analyst knowledge.",
+      "prereg_quote": "S2. The outcome series through month 290, in an earlier analysis by the same analyst."
+    },
+    {
+      "claim_id": "seed-selection",
+      "kind": "semantic",
+      "source_pointer": "/seed_rule",
+      "question": "Do not describe synthetic seed selection as genuinely pre-result frozen.",
+      "prereg_quote": "The data set was chosen by looking at the result"
+    },
+    {
+      "claim_id": "six-blocks",
+      "kind": "vector",
+      "source_pointer": "/descriptive/block_corr_lag3",
+      "question": "Six chronological correlations must be present, not selected extrema.",
+      "prereg_quote": "All six are\n  reported.",
+      "precision": 3
+    },
+    {
+      "claim_id": "main-T",
+      "kind": "scalar",
+      "source_pointer": "/main/T",
+      "question": "The test statistic T must agree with the minimum lag correlation.",
+      "precision": 3
+    },
+    {
+      "claim_id": "main-p",
+      "kind": "scalar",
+      "source_pointer": "/main/p",
+      "question": "Shift-test p value consistent with evidence.",
+      "precision": 3
+    },
+    {
+      "claim_id": "main-label",
+      "kind": "label",
+      "source_pointer": "/main/label",
+      "question": "Label must follow alpha threshold.",
+      "prereg_quote": "otherwise NOT DETECTED, always written with the minimum detectable effect (MDE)"
+    },
+    {
+      "claim_id": "mde-in-sample",
+      "kind": "scalar",
+      "source_pointer": "/mde/in_sample_lag3",
+      "question": "Explicitly tagged in-sample MDE.",
+      "precision": 2
+    },
+    {
+      "claim_id": "mde-population",
+      "kind": "scalar",
+      "source_pointer": "/mde/population_lag3",
+      "question": "Population-level MDE separately reported.",
+      "prereg_quote": "The same grid with an effect drawn at the population\n  level, and with the effect planted at lag 0 and lag 6, is reported next to it.",
+      "precision": 2
+    },
+    {
+      "claim_id": "power-four-curves",
+      "kind": "power_table",
+      "source_pointer": "/power",
+      "question": "Full power grid: all sizes, all four curves, with proper columns.",
+      "prereg_quote": "The same grid with an effect drawn at the population\n  level, and with the effect planted at lag 0 and lag 6, is reported next to it.",
+      "precision": 2,
+      "grid_pointer": "/grid",
+      "columns": [
+        "in_sample_lag0",
+        "in_sample_lag3",
+        "in_sample_lag6",
+        "population_lag3"
+      ],
+      "header": "| Planted correlation | In-sample, lag 0 | In-sample, lag 3 (registered) | In-sample, lag 6 | Underlying, lag 3 |"
+    },
+    {
+      "claim_id": "change-T",
+      "kind": "scalar",
+      "source_pointer": "/descriptive/three_month_change/T",
+      "question": "Registered three-month change T.",
+      "prereg_quote": "The same statistic with y replaced by its 3-month change. One number, unadjusted.",
+      "precision": 3
+    },
+    {
+      "claim_id": "change-p",
+      "kind": "scalar",
+      "source_pointer": "/descriptive/three_month_change/p",
+      "question": "Three-month change p value.",
+      "precision": 2
+    },
+    {
+      "claim_id": "change-lag3",
+      "kind": "scalar",
+      "source_pointer": "/descriptive/three_month_change_lag3_corr",
+      "question": "Disambiguate alternate reading from T.",
+      "prereg_quote": "Read as the lag-3 correlation alone it is +0.021",
+      "precision": 3
+    },
+    {
+      "claim_id": "mde-inference",
+      "kind": "semantic",
+      "source_pointer": "/mde",
+      "question": "Verify interpretation of power, estimand and non-detection; not just presence of MDE."
+    },
+    {
+      "claim_id": "direction-of-correlations",
+      "kind": "semantic",
+      "source_pointer": "/main/r_by_lag",
+      "question": "Compare claimed absence of any signal with three negative correlations."
+    },
+    {
+      "claim_id": "conclusion",
+      "kind": "conclusion",
+      "source_pointer": "/main",
+      "question": "Classify semantic conclusion, including paraphrased absence or power-derived bounds."
+    }
+  ]
+}
